@@ -1,0 +1,1 @@
+{"version":3,"file":"get-repo-info.d.ts","sourceRoot":"","sources":["../../src/tools/get-repo-info.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,CAAC,EAAE,MAAM,KAAK,CAAC;AAIxB;;;GAGG;AACH,wBAAsB,qBAAqB,CAAC,MAAM,EAAE,MAAM;;;;;;;;sBAa9B;QACtB,KAAK,EAAE,MAAM,CAAC;QACd,IAAI,EAAE,MAAM,CAAC;QACb,MAAM,CAAC,EAAE,MAAM,CAAC;KACjB;;;;;;;;;;;;;GA2CJ"}

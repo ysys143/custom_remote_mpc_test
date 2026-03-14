@@ -1,0 +1,179 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1773474209267,
+  "projectRoot": "/Users/jaesolshin/Documents/GitHub/custom_remote_mpc_test",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {},
+  "hotPaths": [
+    {
+      "path": "src/server.ts",
+      "accessCount": 21,
+      "lastAccessed": 1773497837809,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 13,
+      "lastAccessed": 1773494470128,
+      "type": "file"
+    },
+    {
+      "path": "Dockerfile",
+      "accessCount": 10,
+      "lastAccessed": 1773497842751,
+      "type": "file"
+    },
+    {
+      "path": "tsconfig.json",
+      "accessCount": 8,
+      "lastAccessed": 1773494470442,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 7,
+      "lastAccessed": 1773494469797,
+      "type": "directory"
+    },
+    {
+      "path": "src/services/cache.service.ts",
+      "accessCount": 6,
+      "lastAccessed": 1773493219809,
+      "type": "file"
+    },
+    {
+      "path": "initial_idea.md",
+      "accessCount": 5,
+      "lastAccessed": 1773478911618,
+      "type": "file"
+    },
+    {
+      "path": "src/index.ts",
+      "accessCount": 5,
+      "lastAccessed": 1773494476415,
+      "type": "file"
+    },
+    {
+      "path": ".dockerignore",
+      "accessCount": 5,
+      "lastAccessed": 1773497843848,
+      "type": "file"
+    },
+    {
+      "path": "src/services/fs.service.ts",
+      "accessCount": 4,
+      "lastAccessed": 1773493220836,
+      "type": "file"
+    },
+    {
+      "path": "deploy.sh",
+      "accessCount": 4,
+      "lastAccessed": 1773497843896,
+      "type": "file"
+    },
+    {
+      "path": "src/middleware/auth.middleware.ts",
+      "accessCount": 3,
+      "lastAccessed": 1773491934494,
+      "type": "file"
+    },
+    {
+      "path": "src/tools/list-files.ts",
+      "accessCount": 3,
+      "lastAccessed": 1773492987561,
+      "type": "file"
+    },
+    {
+      "path": "README-DEPLOYMENT.md",
+      "accessCount": 3,
+      "lastAccessed": 1773497832675,
+      "type": "file"
+    },
+    {
+      "path": "src/services/git.service.ts",
+      "accessCount": 2,
+      "lastAccessed": 1773492759019,
+      "type": "file"
+    },
+    {
+      "path": "src/tools/fetch-repo.ts",
+      "accessCount": 2,
+      "lastAccessed": 1773492760323,
+      "type": "file"
+    },
+    {
+      "path": "src/tools/read-file.ts",
+      "accessCount": 2,
+      "lastAccessed": 1773492760752,
+      "type": "file"
+    },
+    {
+      "path": "src/tools/get-repo-info.ts",
+      "accessCount": 2,
+      "lastAccessed": 1773492761116,
+      "type": "file"
+    },
+    {
+      "path": "src/tools/analyze-dependencies.ts",
+      "accessCount": 2,
+      "lastAccessed": 1773493221489,
+      "type": "file"
+    },
+    {
+      "path": "src/services/tree-sitter.service.ts",
+      "accessCount": 2,
+      "lastAccessed": 1773494412260,
+      "type": "file"
+    },
+    {
+      "path": "src/tools/analyze-structure.ts",
+      "accessCount": 2,
+      "lastAccessed": 1773494412782,
+      "type": "file"
+    },
+    {
+      "path": "src/tools/search-files.ts",
+      "accessCount": 1,
+      "lastAccessed": 1773493007213,
+      "type": "file"
+    },
+    {
+      "path": "src/tools/scan-security.ts",
+      "accessCount": 1,
+      "lastAccessed": 1773493033068,
+      "type": "file"
+    },
+    {
+      "path": ".npmrc",
+      "accessCount": 1,
+      "lastAccessed": 1773494827878,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

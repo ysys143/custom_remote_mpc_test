@@ -1,0 +1,7 @@
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"superpowers:brainstorming"}
+{"t":0,"agent":"a5b183c","agent_type":"Explore","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a5b183c","agent_type":"Explore","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a5b183c","agent_type":"Explore","event":"agent_stop","success":true,"duration_ms":36175}
+{"t":0,"agent":"a30535d","agent_type":"Plan","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a30535d","agent_type":"Plan","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a30535d","agent_type":"Plan","event":"agent_stop","success":true,"duration_ms":159278}

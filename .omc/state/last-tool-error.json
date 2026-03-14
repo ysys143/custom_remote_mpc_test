@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"git status --short && echo \\\"---\\\" && git log --oneline -3\",\"description\":\"Check git status and recent commits\"}",
+  "error": "Exit code 128\n?? .cwf/\n?? .dockerignore\n?? .npmrc\n?? .omc/\n?? Dockerfile\n?? README-DEPLOYMENT.md\n?? deploy.sh\n?? dist/\n?? initial_idea.md\n?? node_modules/\n?? package-lock.json\n?? package.json\n?? src/\n?? tsconfig.json\n---\nfatal: 현재 'main' 브랜치에 아직 아무 커밋도 없습니다",
+  "timestamp": "2026-03-14T14:22:41.536Z",
+  "retry_count": 1
+}
